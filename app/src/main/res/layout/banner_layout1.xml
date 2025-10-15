@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+    </data>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="6"
+        android:rowCount="2">
+
+        <ImageView
+            android:id="@+id/linghongbao"
+            android:layout_width="25dp"
+            android:layout_height="35dp"
+            android:layout_row="0"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+            android:src="@drawable/hongbao" />
+
+        <ImageView
+            android:id="@+id/fuye"
+            android:layout_width="25dp"
+            android:layout_height="35dp"
+            android:layout_columnWeight="1"
+            android:src="@drawable/fuye" />
+
+        <ImageView
+            android:id="@+id/shuma"
+            android:layout_width="25dp"
+            android:layout_height="35dp"
+            android:layout_columnWeight="1"
+            android:src="@drawable/shouji" />
+
+        <ImageView
+            android:id="@+id/huishou"
+            android:layout_width="25dp"
+            android:layout_height="35dp"
+            android:layout_columnWeight="1"
+            android:src="@drawable/huishou" />
+
+        <ImageView
+            android:id="@+id/ershoufang"
+            android:layout_width="25dp"
+            android:layout_height="35dp"
+            android:layout_columnWeight="1"
+            android:src="@drawable/ershoufang" />
+
+        <ImageView
+            android:id="@+id/yubi"
+            android:layout_width="25dp"
+            android:layout_height="35dp"
+            android:layout_columnWeight="1"
+            android:src="@drawable/yubi" />
+
+        <TextView
+            android:id="@+id/hongbao_text"
+            android:gravity="center"
+            android:layout_row="1"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+            android:text="领红包"/>
+
+        <TextView
+            android:id="@+id/fuye_text"
+            android:gravity="center"
+            android:layout_row="1"
+            android:layout_column="1"
+            android:layout_columnWeight="1"
+            android:text="神奇副业"/>
+
+        <TextView
+            android:id="@+id/shuma_text"
+            android:gravity="center"
+            android:layout_row="1"
+            android:layout_column="2"
+            android:layout_columnWeight="1"
+            android:text="手机数码"/>
+
+
+        <TextView
+            android:id="@+id/huishou_text"
+            android:gravity="center"
+            android:layout_row="1"
+            android:layout_column="3"
+            android:layout_columnWeight="1"
+            android:text="极速回收"/>
+
+        <TextView
+            android:id="@+id/ershoufang_text"
+            android:gravity="center"
+            android:layout_row="1"
+            android:layout_column="4"
+            android:layout_columnWeight="1"
+            android:text="二手房"/>
+
+        <TextView
+            android:id="@+id/yubi_text"
+            android:gravity="center"
+            android:layout_row="1"
+            android:layout_column="5"
+            android:layout_columnWeight="1"
+            android:text="鱼币抵钱"/>
+
+    </GridLayout>
+</layout>

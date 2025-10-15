@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <View
+            android:id="@+id/margin"
+            android:layout_width="match_parent"
+            android:layout_height="10dp"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <com.example.mybusyfish.WrapContentViewPager2Layout
+            android:id="@+id/recommend_viewpager2_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/margin">
+
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/recommend_viewpager2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+        </com.example.mybusyfish.WrapContentViewPager2Layout>
+
+
+
+        <!-- <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/recommend_viewpager2"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            app:layout_constraintTop_toBottomOf="@id/margin"/> -->
+
+
+
+        <me.relex.circleindicator.CircleIndicator3
+            android:id="@+id/indicator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/recommend_viewpager2_layout"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:ci_drawable="@drawable/indicator_selector"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>
