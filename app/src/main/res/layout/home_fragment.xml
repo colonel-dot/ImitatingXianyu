@@ -8,7 +8,6 @@
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
-        android:background="@color/white"
         android:layout_height="match_parent">
 
         <ImageView
@@ -44,18 +43,16 @@
 
         <com.google.android.material.tabs.TabLayout
             android:id="@+id/home_tab"
-            android:background="@color/white"
             android:layout_width="match_parent"
             android:layout_height="40dp"
             android:layout_marginTop="5dp"
             app:tabMode="scrollable"
             android:gravity="start"
-            app:tabPaddingEnd="2dp"
             app:tabTextColor="@color/gray"
             app:tabSelectedTextColor="@color/black"
             app:tabGravity="start"
             app:tabIndicatorColor="@color/black"
-            android:textSize="20sp"
+            android:textSize="30sp"
             app:layout_constraintTop_toBottomOf="@id/search_title"/>
 
 

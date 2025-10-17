@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="10dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/xian_text"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginTop="8dp"
+            android:text="西安"
+            android:textColor="@color/black"
+            android:textSize="16sp" />
+
+        <ImageView
+            android:id="@+id/down_arrow"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            app:layout_constraintStart_toEndOf="@id/xian_text"
+            app:layout_constraintTop_toTopOf="@id/xian_text"
+            android:layout_marginTop="3dp"
+            android:src="@drawable/arrow_down"
+            app:layout_constraintBottom_toBottomOf="@id/xian_text" />
+
+        <include
+            android:id="@+id/location_search_bar"
+            layout="@layout/search_bar"
+            android:layout_width="285dp"
+            android:layout_height="35dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/down_arrow"
+            app:layout_constraintTop_toTopOf="@id/xian_text"
+            app:layout_constraintBottom_toBottomOf="@id/xian_text" />
+
+        <me.relex.circleindicator.CircleIndicator3
+            android:id="@+id/indicator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            app:ci_drawable="@drawable/indicator_selector"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/location_viewpager2_layout" />
+
+
+        <com.example.mybusyfish.WrapContentViewPager2Layout
+            android:id="@+id/location_viewpager2_layout"
+            app:layout_constraintTop_toBottomOf="@id/location_search_bar"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/location_viewpager2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+        </com.example.mybusyfish.WrapContentViewPager2Layout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

@@ -10,9 +10,6 @@ import com.example.mybusyfish.databinding.BannerLayout1Binding
 
 class Banner1Fragment : Fragment() {
     private lateinit var binding: BannerLayout1Binding
-    override fun onResume() {
-        super.onResume()
-    }
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -21,13 +18,5 @@ class Banner1Fragment : Fragment() {
     ): View? {
         binding = BannerLayout1Binding.inflate(inflater, container, false)
         return binding.root
-    }
-
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-    }
-
-    override fun onAttach(activity: Activity) {
-        super.onAttach(activity)
     }
 }

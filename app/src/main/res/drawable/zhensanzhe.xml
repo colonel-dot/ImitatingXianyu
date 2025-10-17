@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 黄色边框背景 -->
+    <item>
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="2dp"
+                android:color="#FFD700" />
+            <solid android:color="#FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- 左侧三角形箭头 -->
+    <item
+        android:left="-10dp"
+        android:right="10dp">
+        <rotate android:fromDegrees="45">
+            <shape android:shape="rectangle">
+                <solid android:color="#FFD700" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

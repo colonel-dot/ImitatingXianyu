@@ -11,10 +11,6 @@ import com.example.mybusyfish.databinding.FragmentFollowBinding
 class FollowFragment : Fragment() {
     private lateinit var binding: FragmentFollowBinding
 
-    override fun onResume() {
-        super.onResume()
-    }
-
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,

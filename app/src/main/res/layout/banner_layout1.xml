@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layout xmlns:android="http://schemas.android.com/apk/res/android">
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
 
     <data>
 
@@ -9,6 +10,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:columnCount="6"
+        android:layout_margin="5dp"
         android:rowCount="2">
 
         <ImageView
@@ -27,12 +29,26 @@
             android:layout_columnWeight="1"
             android:src="@drawable/fuye" />
 
-        <ImageView
-            android:id="@+id/shuma"
+        <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="25dp"
             android:layout_height="35dp"
-            android:layout_columnWeight="1"
-            android:src="@drawable/shouji" />
+            android:layout_columnWeight="1">
+            <ImageView
+                android:id="@+id/shuma"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/shouji" />
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="20dp"
+                android:layout_marginEnd="3dp"
+                android:src="@drawable/shuang11"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toEndOf="@id/shuma"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
 
         <ImageView
             android:id="@+id/huishou"

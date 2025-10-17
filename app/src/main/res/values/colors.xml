@@ -2,7 +2,7 @@
 <resources>
     <color name="system_gray">#EEEEEEEE</color>
     <color name="black">#FF000000</color>
-
+    <color name="red">#FF0000</color>
     <color name="light_black">#23190F</color>
     <color name="white">#FFFFFFFF</color>
     <color name="chocolate">#D2691E</color>

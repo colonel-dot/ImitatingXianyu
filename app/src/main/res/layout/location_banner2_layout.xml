@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+    </data>
+
+    <GridLayout
+        android:rowCount="10"
+        android:columnCount="5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/meizhuang"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_row="0"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+            android:src="@drawable/meijiazhuangfa" />
+
+        <ImageView
+            android:id="@+id/jianlou"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:src="@drawable/jianlou" />
+
+        <ImageView
+            android:id="@+id/lingyang"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:src="@drawable/lingyang" />
+
+        <ImageView
+            android:id="@+id/linli"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:src="@drawable/linli" />
+
+        <ImageView
+            android:id="@+id/weixiu"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:src="@drawable/jiatingweixiu" />
+
+        <TextView
+            android:id="@+id/meijia_text"
+            android:gravity="center"
+            android:layout_row="1"
+            android:layout_column="0"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:layout_columnWeight="1"
+            android:text="美甲妆发"/>
+
+        <TextView
+            android:id="@+id/jianlou_text"
+            android:gravity="center"
+            android:layout_row="1"
+            android:layout_column="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:layout_columnWeight="1"
+            android:text="本地捡漏"/>
+
+        <TextView
+            android:id="@+id/lingyang_text"
+            android:gravity="center"
+            android:layout_row="1"
+            android:layout_column="2"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:layout_columnWeight="1"
+            android:text="0元领养"/>
+
+
+        <TextView
+            android:id="@+id/linlijia_text"
+            android:gravity="center"
+            android:layout_row="1"
+            android:layout_column="3"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="邻里价"/>
+
+        <TextView
+            android:id="@+id/weixiu_text"
+            android:gravity="center"
+            android:layout_row="1"
+            android:layout_column="4"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="家庭维修"/>
+
+        <!-- 第二行 -->
+
+        <ImageView
+            android:id="@+id/peizhen"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_row="2"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+
+            android:layout_marginTop="15dp"
+            android:src="@drawable/peizhen" />
+
+        <ImageView
+            android:id="@+id/sijiao"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_marginTop="15dp"
+
+            android:layout_columnWeight="1"
+            android:src="@drawable/sijiao" />
+
+        <ImageView
+            android:id="@+id/yuepai"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_marginTop="15dp"
+
+            android:layout_columnWeight="1"
+            android:src="@drawable/yuepai" />
+
+        <ImageView
+            android:id="@+id/canyin"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_marginTop="15dp"
+
+            android:layout_columnWeight="1"
+            android:src="@drawable/meishi" />
+
+        <ImageView
+            android:id="@+id/xianzhiqun"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_marginTop="15dp"
+
+            android:layout_columnWeight="1"
+            android:src="@drawable/xianzhiqun" />
+
+        <TextView
+            android:id="@+id/peizhenpeilian_text"
+            android:gravity="center"
+            android:layout_row="3"
+            android:layout_column="0"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:layout_columnWeight="1"
+            android:text="陪诊陪练"/>
+
+        <TextView
+            android:id="@+id/sijiao_text"
+            android:gravity="center"
+            android:layout_row="3"
+            android:layout_column="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:layout_columnWeight="1"
+            android:text="1v1私教"/>
+
+        <TextView
+            android:id="@+id/yuepai_text"
+            android:gravity="center"
+            android:layout_row="3"
+            android:layout_column="2"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:layout_columnWeight="1"
+            android:text="本地约拍"/>
+
+
+        <TextView
+            android:id="@+id/meishi_text"
+            android:gravity="center"
+            android:layout_row="3"
+            android:layout_column="3"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:layout_columnWeight="1"
+            android:text="餐饮美食"/>
+
+        <TextView
+            android:id="@+id/xianzhiqun_text"
+            android:gravity="center"
+            android:layout_row="3"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:layout_column="4"
+            android:layout_columnWeight="1"
+            android:text="闲置群"/>
+
+        <!-- 第三行 -->
+
+        <ImageView
+            android:id="@+id/paotui"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_row="4"
+            android:layout_column="0"
+            android:layout_marginTop="15dp"
+
+            android:layout_columnWeight="1"
+            android:src="@drawable/paotui" />
+
+        <ImageView
+            android:id="@+id/minsu"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:layout_marginTop="15dp"
+
+            android:src="@drawable/minsulaowu" />
+
+        <ImageView
+            android:id="@+id/shangmenfuwu"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:layout_marginTop="15dp"
+
+            android:src="@drawable/shangmenfuwu" />
+
+        <ImageView
+            android:id="@+id/yanchupiaowu"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:layout_marginTop="15dp"
+
+            android:src="@drawable/piaowu" />
+
+        <ImageView
+            android:id="@+id/tingchexiche"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:layout_marginTop="15dp"
+
+            android:src="@drawable/tingchexiche" />
+
+        <TextView
+            android:id="@+id/paotui_text"
+            android:gravity="center"
+            android:layout_row="5"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="跑腿代办"/>
+
+        <TextView
+            android:id="@+id/minsu_text"
+            android:gravity="center"
+            android:layout_row="5"
+            android:layout_column="1"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="民俗老物"/>
+
+        <TextView
+            android:id="@+id/shangmen_text"
+            android:gravity="center"
+            android:layout_row="5"
+            android:layout_column="2"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="上门服务"/>
+
+
+        <TextView
+            android:id="@+id/yanchupiaowu_text"
+            android:gravity="center"
+            android:layout_row="5"
+            android:layout_column="3"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="演出票务"/>
+
+        <TextView
+            android:id="@+id/tingchexiche_text"
+            android:gravity="center"
+            android:layout_row="5"
+            android:layout_column="4"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="停车洗车"/>
+
+        <!-- 第四行 -->
+
+        <ImageView
+            android:id="@+id/baojieshouna"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_row="6"
+            android:layout_column="0"
+            android:layout_marginTop="15dp"
+
+            android:layout_columnWeight="1"
+            android:src="@drawable/baojie" />
+
+        <ImageView
+            android:id="@+id/yangwa"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:layout_marginTop="15dp"
+
+            android:src="@drawable/yangwa" />
+
+        <ImageView
+            android:id="@+id/shunfengche"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:layout_marginTop="15dp"
+
+            android:src="@drawable/shuifengche" />
+
+        <ImageView
+            android:id="@+id/kuaididaifa"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:layout_marginTop="15dp"
+
+            android:src="@drawable/daifa" />
+
+        <ImageView
+            android:id="@+id/chuyou"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:layout_marginTop="15dp"
+            android:src="@drawable/lvyou" />
+
+        <TextView
+            android:id="@+id/baojie_text"
+            android:gravity="center"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="保洁收纳"/>
+
+        <TextView
+            android:id="@+id/yangwa_text"
+            android:gravity="center"
+            android:layout_column="1"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="宝妈养娃"/>
+
+        <TextView
+            android:id="@+id/shunfengche_text"
+            android:gravity="center"
+            android:layout_column="2"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="搭顺风车"/>
+
+
+        <TextView
+            android:id="@+id/kuaididaifa_text"
+            android:gravity="center"
+            android:layout_column="3"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="快递代发"/>
+
+        <TextView
+            android:id="@+id/lvyou_text"
+            android:gravity="center"
+            android:layout_column="4"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="省钱出游"/>
+
+        <!-- 第五行-->
+
+        <ImageView
+            android:id="@+id/banjialahuo"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_row="8"
+            android:layout_column="0"
+            android:layout_marginTop="15dp"
+
+            android:layout_columnWeight="1"
+            android:src="@drawable/banjia" />
+
+        <ImageView
+            android:id="@+id/shouche"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:layout_marginTop="15dp"
+
+            android:src="@drawable/shouche" />
+
+        <ImageView
+            android:id="@+id/huishou"
+            android:layout_width="17dp"
+            android:layout_height="25dp"
+            android:layout_columnWeight="1"
+            android:layout_marginTop="15dp"
+
+            android:src="@drawable/shangmenhuishou" />
+
+
+
+        <TextView
+            android:id="@+id/banjialahuo_text"
+            android:gravity="center"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="搬家拉货"/>
+
+        <TextView
+            android:id="@+id/shouche_text"
+            android:gravity="center"
+            android:layout_column="1"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="高价收车"/>
+
+        <TextView
+            android:id="@+id/shangmenhuishou_text"
+            android:gravity="center"
+            android:layout_column="2"
+            android:layout_columnWeight="1"
+            android:textColor="@color/black"
+            android:textSize="10sp"
+            android:text="上门回收"/>
+
+
+
+
+    </GridLayout>
+</layout>

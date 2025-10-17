@@ -4,16 +4,17 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <data>
-
+        <variable
+            name="activity"
+            type="com.example.mybusyfish.MainActivity" />
     </data>
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/main"
-        android:background="@color/white"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         tools:context=".MainActivity">
-        
+
 
         <FrameLayout
             android:id="@+id/main_fragment"
@@ -27,6 +28,7 @@
             layout="@layout/main_bottom_navigation"
             android:layout_width="match_parent"
             android:layout_height="60dp"
+            app:activity="@{activity}"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintBottom_toBottomOf="parent" />
 
