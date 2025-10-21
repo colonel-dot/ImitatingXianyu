@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:src="@drawable/shuang11"
+            android:id="@+id/zhideguanzhu_avatar1"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginStart="10dp"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:backgroundTint="@color/yellow"
+            android:id="@+id/guanzhu_layout"
+            android:layout_width="60dp"
+            android:layout_height="30dp"
+            android:layout_margin="5dp"
+            app:layout_constraintEnd_toStartOf="@id/gengduo"
+            android:layout_marginEnd="5dp"
+            app:layout_constraintTop_toTopOf="@id/zhideguanzhu_avatar1"
+            app:layout_constraintBottom_toBottomOf="@id/zhideguanzhu_avatar1">
+            <com.example.mybusyfish.CustomFontTextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:textSize="13sp"
+                android:text="+关注"
+                />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/guanzhu1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="rose"
+            android:textColor="@color/black"
+            app:layout_constraintStart_toEndOf="@id/zhideguanzhu_avatar1"
+            android:layout_marginStart="4dp"
+            app:layout_constraintTop_toTopOf="@id/zhideguanzhu_avatar1"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:backgroundTint="@color/light_blue"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            app:layout_constraintStart_toEndOf="@id/guanzhu1"
+            android:layout_marginStart="5dp"
+            app:layout_constraintTop_toTopOf="@id/guanzhu1"
+            app:layout_constraintBottom_toBottomOf="@id/guanzhu1">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="wrap_content"
+                android:layout_margin="3dp"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:id="@+id/guanzhudianzan1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/guanzhudianzang"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"/>
+                <com.example.mybusyfish.CustomFontTextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:textSize="10sp"
+                    android:textColor="@color/sky_blue"
+                    app:layout_constraintStart_toEndOf="@id/guanzhudianzan1"
+                    android:text="鱼小铺L7"
+                    />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+
+
+        <TextView
+            android:id="@+id/fabu1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="9sp"
+            android:text="56粉丝 | 卖出753笔"
+            app:layout_constraintTop_toBottomOf="@id/guanzhu1"
+            android:layout_marginTop="3dp"
+            app:layout_constraintStart_toStartOf="@id/guanzhu1"/>
+
+        <ImageView
+            android:id="@+id/gengduo"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            app:layout_constraintTop_toTopOf="@id/zhideguanzhu_avatar1"
+            app:layout_constraintBottom_toBottomOf="@id/zhideguanzhu_avatar1"
+            android:src="@drawable/gengduo"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="10dp"/>
+
+        <TextView
+            android:id="@+id/price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="￥60.7"
+            android:textSize="15sp"
+            app:layout_constraintTop_toBottomOf="@id/fabu1"
+            app:layout_constraintStart_toStartOf="@id/fabu1"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/red"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/xiangyao"
+            android:text="2人想要 | 80浏览"
+            android:textSize="10sp"
+            android:layout_marginEnd="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:textColor="@color/gray"
+            app:layout_constraintTop_toTopOf="@id/price"/>
+
+        <TextView
+            android:id="@+id/goods"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/price"
+            app:layout_constraintStart_toStartOf="@id/guanzhu1"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:textSize="15sp"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="5dp"
+            android:textColor="@color/black"
+            android:text="眼镜厂Grandista系列点巨人电次景品"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/goods_image_layout"
+            android:layout_width="110dp"
+            android:layout_height="140dp"
+            app:layout_constraintTop_toBottomOf="@id/goods"
+            app:layout_constraintStart_toStartOf="@id/price"
+            android:layout_marginTop="5dp">
+            <ImageView
+                android:id="@+id/goods_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                />
+        </com.google.android.material.card.MaterialCardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

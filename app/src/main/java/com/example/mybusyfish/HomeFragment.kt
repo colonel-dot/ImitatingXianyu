@@ -11,7 +11,7 @@ import com.google.android.material.tabs.TabLayoutMediator
 
 class HomeFragment : Fragment() {
     private lateinit var binding: HomeFragmentBinding
-    private val titlesList = listOf<String>("关注", "推荐", "广场")
+    private val titlesList = listOf<String>("关注", "推荐", "广场", "新发")
     override fun onResume() {
         super.onResume()
     }
@@ -31,7 +31,8 @@ class HomeFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        val fragmentList: List<Fragment> = listOf(FollowFragment(), RecommendFragment(), SquareFragment())
+        val fragmentList: List<Fragment> = listOf(FollowFragment(), RecommendFragment(), SquareFragment(),
+            NewIssueFragment())
         val adapter: HomeViewPagerAdapter = HomeViewPagerAdapter(this, fragmentList)
         binding.homeViewpager2.adapter = adapter
         binding.homeViewpager2.setCurrentItem(1, false)

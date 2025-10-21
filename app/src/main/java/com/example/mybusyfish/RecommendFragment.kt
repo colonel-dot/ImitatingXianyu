@@ -78,22 +78,74 @@ class RecommendFragment: Fragment() {
             .centerCrop()
             .into(binding.icXiaomabaoli)
 
-        /*Glide.with(this)
-            .load(goodsBianmuUrl)
-            .diskCacheStrategy(DiskCacheStrategy.ALL)  // 缓存优化
-            .override(binding.recommendItem.icGoods.width, binding.recommendItem.icGoods.height)                      // 按需缩放，防止OOM
-            .centerCrop()
-            .into(binding.recommendItem.icGoods)*/
-
         val badge = BadgeDrawable.create(requireContext())
 
         badge.isVisible = true
     }
 
     fun initGoodsList() {
-        goodsList.add(Goods("二十四史一套全的，有点笔记痕迹", 180f, 7, "ershisishi.jpg", "高雪芹", "makongduo.jpg"))
-        goodsList.add(Goods("【清仓处理】全新未使用", 22.66f, 228, "nailong.jpg", "刘组长", "liuyaoheng.jpg"))
-        goodsList.add(Goods("康比特锌镁肌酸100g", 22.30f, 1277, "jisuan.jpg", "于瓦辛格", "yuhao.jpg"))
-        goodsList.add(Goods("oppopadair2代,", 640f, 9, "pad.jpg", "蒿擎天", "haorunyuan.jpg"))
+        repeat(2){
+            goodsList.add(
+                Goods(
+                    "二十四史一套全的，有点笔记痕迹，光明日报出版社",
+                    180f,
+                    7,
+                    "ershisishi.jpg",
+                    "高雪芹",
+                    "makongduo.jpg",
+                    false,
+                    "古籍控的终极梦想",
+                    true
+                )
+            )
+            goodsList.add(
+                Goods(
+                    "【清仓处理】全新未使用",
+                    22.66f,
+                    228,
+                    "nailong.jpg",
+                    "刘组长",
+                    "liuyaoheng.jpg",
+                    true,
+                    baoyou = false
+                )
+            )
+            goodsList.add(
+                Goods(
+                    "康比特锌镁肌酸100g",
+                    22.30f,
+                    1277,
+                    "jisuan.jpg",
+                    "于瓦辛格",
+                    "yuhao.jpg",
+                    false,
+                    "健身大佬的秘密藏货",
+                    baoyou = true
+                )
+            )
+            goodsList.add(Goods("oppopadair2代,", 640f, 9, "pad.jpg", "蒿擎天", "haorunyuan.jpg"))
+            goodsList.add(
+                Goods(
+                    "小米手环8，标准版,功能完整",
+                    82f,
+                    11,
+                    "shouhuan.jpg",
+                    "雪魔头",
+                    "lijiaxue.jpg",
+                    true
+                )
+            )
+            goodsList.add(
+                Goods(
+                    "必备青春疼痛文学",
+                    20f,
+                    39,
+                    "xiaoshuo.jpg",
+                    "徐某空",
+                    "xuzhaoru.jpg",
+                    true
+                )
+            )
+        }
     }
 }

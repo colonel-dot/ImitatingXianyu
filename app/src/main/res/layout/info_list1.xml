@@ -1,0 +1,593 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/info_layout2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/system_gray">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+
+            android:id="@+id/info_search_bar"
+            android:layout_width="match_parent"
+
+            android:layout_height="40dp"
+            android:layout_marginTop="15dp"
+            app:layout_constraintTop_toTopOf="parent"
+            android:backgroundTint="@color/system_gray"
+            android:background="@drawable/bg_search_bar">
+
+            <ImageView
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:id="@+id/search_icon"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="5dp"
+                android:src="@drawable/search_gray" />
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toEndOf="@id/search_icon"
+                app:layout_constraintTop_toTopOf="@id/search_icon"
+                app:layout_constraintBottom_toBottomOf="@id/search_icon"
+                android:textColor="@color/gray"
+                android:layout_marginStart="5dp"
+                android:text="搜索聊天记录/联系人/服务号"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            app:layout_constraintTop_toBottomOf="@id/tongzhixiaoxi_layout"
+            android:background="@color/gray"/>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:background="@color/system_gray"
+            android:layout_width="match_parent"
+            android:padding="5dp"
+            android:layout_height="wrap_content"
+            android:id="@+id/tongzhixiaoxi_layout"
+            app:layout_constraintTop_toBottomOf="@id/info_search_bar">
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/xiaoxitongzhi"
+                android:id="@+id/ic_tongzhi"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="通知消息"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                android:layout_marginStart="5dp"
+                app:layout_constraintStart_toEndOf="@id/ic_tongzhi"
+                app:layout_constraintTop_toTopOf="@id/ic_tongzhi"
+                android:id="@+id/text_tongzhi"/>
+
+            <TextView
+                android:id="@+id/tongzhi_content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="11sp"
+                android:textColor="@color/gray"
+                app:layout_constraintTop_toBottomOf="@id/text_tongzhi"
+                app:layout_constraintStart_toStartOf="@id/text_tongzhi"
+                android:text="请领取50闲鱼币奖励"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10-17"
+                android:textSize="8sp"
+                android:textColor="@color/gray"
+                app:layout_constraintStart_toStartOf="@id/tongzhi_content"
+                app:layout_constraintTop_toBottomOf="@id/tongzhi_content"/>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            app:layout_constraintTop_toBottomOf="@id/tongzhixiaoxi_layout"
+            android:background="@color/gray"/>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:padding="5dp"
+            android:background="@color/system_gray"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/tongzhixiaoxi_layout"
+            android:id="@+id/hudongxiaoxi_layout">
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/hudongxiaoxi"
+                android:id="@+id/ic_hudong"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="互动消息"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                android:layout_marginStart="5dp"
+                app:layout_constraintStart_toEndOf="@id/ic_hudong"
+                app:layout_constraintTop_toTopOf="@id/ic_hudong"
+                android:id="@+id/text_hudong"/>
+
+            <TextView
+                android:id="@+id/hudong_content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="11sp"
+                android:textColor="@color/gray"
+                app:layout_constraintTop_toBottomOf="@id/text_hudong"
+                app:layout_constraintStart_toStartOf="@id/text_hudong"
+                android:text="鱼子酱酱 评论了你的宝……"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="9-22"
+                android:textSize="8sp"
+                android:textColor="@color/gray"
+                app:layout_constraintStart_toStartOf="@id/hudong_content"
+                app:layout_constraintTop_toBottomOf="@id/hudong_content"/>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:padding="5dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/hudongxiaoxi_layout"
+            android:id="@+id/jingxuan_layout">
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/jingxuan"
+                android:id="@+id/ic_jingxuan"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="闲鱼精选"
+                android:textColor="@color/black"
+                android:layout_marginStart="5dp"
+                android:textSize="15sp"
+                app:layout_constraintStart_toEndOf="@id/ic_jingxuan"
+                app:layout_constraintTop_toTopOf="@id/ic_jingxuan"
+                android:id="@+id/text_jingxuan"/>
+
+            <TextView
+                android:id="@+id/jingxuan_content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="11sp"
+                android:textColor="@color/gray"
+                app:layout_constraintTop_toBottomOf="@id/text_jingxuan"
+                app:layout_constraintStart_toStartOf="@id/text_jingxuan"
+                android:text="你浏览过的宝贝降价啦~"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10-18"
+                android:textSize="8sp"
+                android:textColor="@color/gray"
+                app:layout_constraintStart_toStartOf="@id/jingxuan_content"
+                app:layout_constraintTop_toBottomOf="@id/jingxuan_content"/>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/gray"
+            android:id="@+id/divide_line3"
+            app:layout_constraintTop_toBottomOf="@id/jingxuan_layout"/>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:background="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/jingxuan_layout"
+            android:id="@+id/guanzhushangxin_layout">
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/guanzhushangxin"
+                android:id="@+id/ic_guanzhushangxin"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="关注上新"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                app:layout_constraintStart_toEndOf="@id/ic_guanzhushangxin"
+                app:layout_constraintTop_toTopOf="@id/ic_guanzhushangxin"
+                android:id="@+id/text_guanzhushangxin"/>
+
+            <TextView
+                android:id="@+id/guanzhushangxin_content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="11sp"
+                android:textColor="@color/gray"
+                app:layout_constraintTop_toBottomOf="@id/text_guanzhushangxin"
+                app:layout_constraintStart_toStartOf="@id/text_guanzhushangxin"
+                android:text="发布了“准者RIGORER长款羽绒···"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="9-14"
+                android:textSize="8sp"
+                android:textColor="@color/gray"
+                app:layout_constraintStart_toStartOf="@id/guanzhushangxin_content"
+                app:layout_constraintTop_toBottomOf="@id/guanzhushangxin_content"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:padding="5dp"
+            app:layout_constraintTop_toBottomOf="@id/guanzhushangxin_layout"
+            android:id="@+id/maihuozhushou_layout">
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/maihuozhushou"
+                android:id="@+id/ic_maihuozhushou"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="卖货助手"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                app:layout_constraintStart_toEndOf="@id/ic_maihuozhushou"
+                app:layout_constraintTop_toTopOf="@id/ic_maihuozhushou"
+                android:id="@+id/text_maihuozhushou"/>
+
+            <TextView
+                android:id="@+id/maihuozhushou_content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="11sp"
+                android:textColor="@color/gray"
+                app:layout_constraintTop_toBottomOf="@id/text_maihuozhushou"
+                app:layout_constraintStart_toStartOf="@id/text_maihuozhushou"
+                android:text="你有购买记录吗？"/>
+
+            <TextView
+                android:id="@+id/maihuozhushou_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="8-28"
+                android:textSize="8sp"
+                android:textColor="@color/gray"
+                app:layout_constraintStart_toStartOf="@id/maihuozhushou_content"
+                app:layout_constraintTop_toBottomOf="@id/maihuozhushou_content"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/system_gray"
+                android:id="@+id/divide_line4"
+                android:layout_marginTop="8dp"
+                app:layout_constraintTop_toBottomOf="@id/maihuozhushou_time"/>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/maihuozhushou_layout"
+            android:id="@+id/xiaoxijilu_layout">
+            <ImageView
+                android:layout_width="12dp"
+                android:layout_height="12dp"
+                android:layout_marginStart="10dp"
+                android:src="@drawable/zhiqiandexiaoxi"
+                android:id="@+id/ic_xiaoxijilu"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="1个月以前的消息"
+                android:textColor="@color/black"
+                android:textSize="10sp"
+                app:layout_constraintStart_toEndOf="@id/ic_xiaoxijilu"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:id="@+id/text_xiaoxijilu"/>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:padding="5dp"
+            app:layout_constraintTop_toBottomOf="@id/xiaoxijilu_layout"
+            android:id="@+id/remenhuodong_layout">
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/remenhuodong"
+                android:id="@+id/ic_remenhuodong"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="热门活动"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                app:layout_constraintStart_toEndOf="@id/ic_remenhuodong"
+                app:layout_constraintTop_toTopOf="@id/ic_remenhuodong"
+                android:id="@+id/text_remenhuodong"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/system_gray"
+                app:layout_constraintTop_toTopOf="@id/text_remenhuodong"
+                app:layout_constraintBottom_toBottomOf="@id/text_remenhuodong"
+                app:layout_constraintStart_toEndOf="@id/text_remenhuodong"
+                app:cardCornerRadius="8dp"
+                android:layout_marginStart="5dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="3dp"
+                    android:textSize="6sp"
+                    android:text="服务号"/>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:id="@+id/remenhuodong_content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="11sp"
+                android:textColor="@color/gray"
+                app:layout_constraintTop_toBottomOf="@id/text_remenhuodong"
+                app:layout_constraintStart_toStartOf="@id/text_remenhuodong"
+                android:text="闲鱼夜校 现在开课！"/>
+
+            <TextView
+                android:id="@+id/remenhuodong_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="09-01"
+                android:textSize="8sp"
+                android:textColor="@color/gray"
+                app:layout_constraintStart_toStartOf="@id/remenhuodong_content"
+                app:layout_constraintTop_toBottomOf="@id/remenhuodong_content"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/system_gray"
+                android:id="@+id/divide_line5"
+                android:layout_marginTop="8dp"
+                app:layout_constraintTop_toBottomOf="@id/remenhuodong_time"/>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:padding="5dp"
+            app:layout_constraintTop_toBottomOf="@id/remenhuodong_layout"
+            android:id="@+id/maijiazhushou_layout">
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/maijiazhushou"
+                android:id="@+id/ic_maijiazhushou"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="卖家小助手"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                app:layout_constraintStart_toEndOf="@id/ic_maijiazhushou"
+                app:layout_constraintTop_toTopOf="@id/ic_maijiazhushou"
+                android:id="@+id/text_maijiazhushou"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/system_gray"
+                app:layout_constraintTop_toTopOf="@id/text_maijiazhushou"
+                app:layout_constraintBottom_toBottomOf="@id/text_maijiazhushou"
+                app:layout_constraintStart_toEndOf="@id/text_maijiazhushou"
+                app:cardCornerRadius="8dp"
+                android:layout_marginStart="5dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="3dp"
+                    android:textSize="6sp"
+                    android:text="服务号"/>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:id="@+id/maijiazhushou_content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="11sp"
+                android:textColor="@color/gray"
+                app:layout_constraintTop_toBottomOf="@id/text_maijiazhushou"
+                app:layout_constraintStart_toStartOf="@id/text_maijiazhushou"
+                android:text=""/>
+
+            <TextView
+                android:id="@+id/maijiazhushou_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2024-11-18"
+                android:textSize="8sp"
+                android:textColor="@color/gray"
+                app:layout_constraintStart_toStartOf="@id/maijiazhushou_content"
+                app:layout_constraintTop_toBottomOf="@id/maijiazhushou_content"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/system_gray"
+                android:id="@+id/divide_line6"
+                android:layout_marginTop="8dp"
+                app:layout_constraintTop_toBottomOf="@id/maijiazhushou_time"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="10dp"
+            android:background="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/maijiazhushou_layout"
+            android:id="@+id/white_margin"/>
+
+        <TextView
+            android:padding="5dp"
+            android:id="@+id/xingqu_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="可能感兴趣的人"
+            app:layout_constraintTop_toBottomOf="@id/white_margin"
+            android:background="@color/white"/>
+
+
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:backgroundTint="@color/white"
+            android:background="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/xingqu_title">
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/xingqu1_layout"
+                    android:background="@color/system_gray"
+                    android:layout_width="100dp"
+                    android:layout_height="160dp"
+                    android:padding="5dp">
+
+                    <ImageView
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:id="@+id/xingqu1_avatar"/>
+
+                    <TextView
+                        android:id="@+id/mutongshouzuo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="木桐手作"
+                        android:textColor="@color/black"
+                        app:layout_constraintStart_toStartOf="@id/xingqu1_avatar"
+                        app:layout_constraintEnd_toEndOf="@id/xingqu1_avatar"
+                        app:layout_constraintTop_toBottomOf="@id/xingqu1_avatar"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="手艺玩家"
+                        android:textSize="10sp"
+                        android:id="@+id/shouyiwanjia"
+                        app:layout_constraintStart_toStartOf="@id/xingqu1_avatar"
+                        app:layout_constraintEnd_toEndOf="@id/xingqu1_avatar"
+                        app:layout_constraintTop_toBottomOf="@id/mutongshouzuo"/>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_marginTop="6dp"
+                        android:backgroundTint="@color/white"
+                        android:id="@+id/guanzhu_layout"
+                        android:layout_width="60dp"
+                        android:layout_height="30dp"
+                        android:layout_margin="5dp"
+                        app:layout_constraintEnd_toEndOf="@id/mutongshouzuo"
+                        app:layout_constraintStart_toStartOf="@id/mutongshouzuo"
+                        android:layout_marginEnd="5dp"
+                        app:layout_constraintTop_toBottomOf="@id/shouyiwanjia">
+                        <com.example.mybusyfish.CustomFontTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:textColor="@color/black"
+                            android:gravity="center"
+                            android:textSize="13sp"
+                            android:text="+关注"
+                            android:id="@+id/guanzhu_text"
+                            />
+                    </com.google.android.material.card.MaterialCardView>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

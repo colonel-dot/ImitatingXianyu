@@ -52,6 +52,7 @@ android {
 }
 
 dependencies {
+    implementation ("jp.wasabeef:recyclerview-animators:4.0.2")
     implementation ("com.github.bumptech.glide:glide:4.15.1")
     kapt ("com.github.bumptech.glide:compiler:4.15.1")
     implementation ("me.relex:circleindicator:2.1.6")

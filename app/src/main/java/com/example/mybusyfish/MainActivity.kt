@@ -1,5 +1,6 @@
 package com.example.mybusyfish
 
+import android.content.Intent
 import android.os.Bundle
 import android.util.Log
 import androidx.activity.enableEdgeToEdge
@@ -47,15 +48,24 @@ class MainActivity : AppCompatActivity() {
         replaceFragment(LocationFragment())
         binding.bottomNavigation.locationIcon.setImageResource(R.drawable.dingwei_selected)
         binding.bottomNavigation.homeIcon.setImageResource(R.drawable.home_normal)
+        binding.bottomNavigation.infoIcon.setImageResource(R.drawable.chat_dot)
     }
 
-    /*fun toSellFragment(){
-        replaceFragment()
-    }
     fun toInfoFragment(){
-        replaceFragment()
+        replaceFragment(InfoFragment())
+        binding.bottomNavigation.infoIcon.setImageResource(R.drawable.info_selected)
+        binding.bottomNavigation.homeIcon.setImageResource(R.drawable.home_normal)
+        binding.bottomNavigation.locationIcon.setImageResource(R.drawable.location)
     }
-    fun toMineFragment(){
+
+    fun toSellActivity(){
+        //replaceFragment(SellIdleActivity())
+        val intent = Intent(this, SellIdleActivity::class.java)
+        startActivity(intent)
+
+    }
+
+    /*fun toMineFragment(){
         replaceFragment()
     }*/
 

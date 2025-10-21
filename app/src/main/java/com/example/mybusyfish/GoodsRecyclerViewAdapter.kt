@@ -1,10 +1,12 @@
 package com.example.mybusyfish
 
 import android.content.Context
+import android.graphics.Color
 import android.net.Uri
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import androidx.core.view.marginStart
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
 import com.bumptech.glide.load.engine.DiskCacheStrategy
@@ -38,6 +40,29 @@ class GoodsRecyclerViewAdapter(private val goodsList: List<Goods>)
         holder.binding.price.text = "￥${goods.price}"
         holder.binding.goodsName.text = goods.name
         holder.binding.peopleWant.text = "${goods.peopleWant}人想要"
+        if(goods.dianzanCnt != -1) {
+            holder.binding.dianzanCnt.text = goods.dianzanCnt.toString()
+        }
+        if(goods.credict == false) {
+            holder.binding.credit.visibility = View.GONE
+        }
+        if(goods.type != "square") {
+            holder.binding.dianzan.visibility = View.GONE
+            holder.binding.dianzanCnt.visibility = View.GONE
+        }
+        if(goods.type == "square") {
+            holder.binding.peopleWant.visibility = View.GONE
+            holder.binding.price.setTextColor(Color.parseColor("#FF000000"))
+        }
+        if(goods.baoyou == false) {
+            holder.binding.baoyou.visibility = View.GONE
+        }
+        if(goods.addition == "") {
+            holder.binding.additionInfo.visibility = View.GONE
+        } else {
+            holder.binding.additionInfoText.text = goods.addition
+        }
+
         Glide.with(context)
             .load(Uri.parse(assetPath))
             .placeholder(com.example.mybusyfish.R.drawable.jiazaizhong)
