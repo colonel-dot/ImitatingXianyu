@@ -41,6 +41,7 @@ class MainActivity : AppCompatActivity() {
         replaceFragment(HomeFragment())
         binding.bottomNavigation.homeIcon.setImageResource(R.drawable.home_selected)
         binding.bottomNavigation.locationIcon.setImageResource(R.drawable.location)
+        binding.bottomNavigation.mineIcon.setImageResource(R.drawable.mine)
     }
 
     fun toLocationFragment(){
@@ -49,6 +50,7 @@ class MainActivity : AppCompatActivity() {
         binding.bottomNavigation.locationIcon.setImageResource(R.drawable.dingwei_selected)
         binding.bottomNavigation.homeIcon.setImageResource(R.drawable.home_normal)
         binding.bottomNavigation.infoIcon.setImageResource(R.drawable.chat_dot)
+        binding.bottomNavigation.mineIcon.setImageResource(R.drawable.mine)
     }
 
     fun toInfoFragment(){
@@ -56,17 +58,20 @@ class MainActivity : AppCompatActivity() {
         binding.bottomNavigation.infoIcon.setImageResource(R.drawable.info_selected)
         binding.bottomNavigation.homeIcon.setImageResource(R.drawable.home_normal)
         binding.bottomNavigation.locationIcon.setImageResource(R.drawable.location)
+        binding.bottomNavigation.mineIcon.setImageResource(R.drawable.mine)
     }
 
     fun toSellActivity(){
-        //replaceFragment(SellIdleActivity())
         val intent = Intent(this, SellIdleActivity::class.java)
         startActivity(intent)
-
     }
 
-    /*fun toMineFragment(){
-        replaceFragment()
-    }*/
+    fun toMineFragment(){
+        replaceFragment(MineFragment())
+        binding.bottomNavigation.mineIcon.setImageResource(R.drawable.mine_selected)
+        binding.bottomNavigation.infoIcon.setImageResource(R.drawable.chat_dot)
+        binding.bottomNavigation.homeIcon.setImageResource(R.drawable.home_normal)
+        binding.bottomNavigation.locationIcon.setImageResource(R.drawable.location)
+    }
 
 }

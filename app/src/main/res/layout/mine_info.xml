@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.google.android.material.card.MaterialCardView
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/zhuashudengji">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:padding="8dp"
+                android:background="@color/apply_yellow"
+                android:layout_height="wrap_content">
+
+                <com.example.mybusyfish.CustomFontTextView
+                    android:id="@+id/dengji_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="邀您开启专属等级"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginStart="5dp" />
+
+                <TextView
+                    android:textSize="7sp"
+                    android:id="@+id/liuliangquan"
+                    app:layout_constraintStart_toStartOf="@id/dengji_text"
+                    app:layout_constraintTop_toBottomOf="@id/dengji_text"
+                    android:layout_marginTop="3dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="流量券、红包、寄件券等大礼包等你领取" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/xianyu"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/zhuashudengji"
+            android:id="@+id/mine_info_layout"
+            android:layout_marginTop="-16dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/white"
+                android:padding="3dp">
+
+                <TextView
+                    android:id="@+id/cnt_shoucang"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:text="5"
+                    android:textColor="@color/black"
+                    app:layout_constraintEnd_toEndOf="@id/shoucang"
+                    app:layout_constraintStart_toStartOf="@id/shoucang"
+
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/shoucang"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="33dp"
+
+                    android:text="我的收藏"
+                    android:textColor="@color/black"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/cnt_shoucang" />
+
+                <TextView
+                    android:id="@+id/cnt_lishiliulan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+
+                    android:text="434"
+                    android:textColor="@color/black"
+                    app:layout_constraintEnd_toEndOf="@id/lishiliulan"
+                    app:layout_constraintStart_toStartOf="@id/lishiliulan"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/lishiliulan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="33dp"
+
+                    android:text="历史浏览"
+                    android:textColor="@color/black"
+                    app:layout_constraintStart_toEndOf="@id/shoucang"
+                    app:layout_constraintTop_toBottomOf="@id/cnt_lishiliulan" />
+
+                <TextView
+                    android:id="@+id/cnt_wodeguanzhu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:text="1"
+                    android:textColor="@color/black"
+                    app:layout_constraintEnd_toEndOf="@id/wodeguanzhu"
+                    app:layout_constraintStart_toStartOf="@id/wodeguanzhu"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/wodeguanzhu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="33dp"
+                    android:text="我的关注"
+                    android:textColor="@color/black"
+                    app:layout_constraintStart_toEndOf="@id/lishiliulan"
+                    app:layout_constraintTop_toBottomOf="@id/cnt_wodeguanzhu" />
+
+                <TextView
+                    android:id="@+id/cnt_hongbaokaquan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:text="2"
+                    android:textColor="@color/black"
+                    app:layout_constraintEnd_toEndOf="@id/hongbaokaquan"
+                    app:layout_constraintStart_toStartOf="@id/hongbaokaquan"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/hongbaokaquan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="33dp"
+                    android:text="红包卡券"
+                    android:textColor="@color/black"
+                    app:layout_constraintStart_toEndOf="@id/wodeguanzhu"
+                    app:layout_constraintTop_toBottomOf="@id/cnt_hongbaokaquan" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

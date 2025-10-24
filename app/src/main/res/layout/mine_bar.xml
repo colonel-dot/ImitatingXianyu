@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/mine_avatar"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/guaishou"
+            android:background="@drawable/circle_bg"
+            android:padding="3dp"
+            android:layout_marginStart="5dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <TextView
+            android:id="@+id/mine_name"
+            android:text="Closer >"
+            android:layout_marginTop="7dp"
+            android:layout_marginStart="3dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="@id/mine_avatar"
+            app:layout_constraintStart_toEndOf="@id/mine_avatar" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="鱼力值448>"
+            android:background="@color/system_gray"
+            android:textSize="8sp"
+            app:layout_constraintTop_toBottomOf="@id/mine_name"
+            app:layout_constraintStart_toStartOf="@id/mine_name"
+            android:id="@+id/mine_yulizhi" />
+
+        <ImageView
+            android:id="@+id/ic_kefu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/kefu"
+            android:layout_marginEnd="15dp"
+            app:layout_constraintEnd_toStartOf="@id/ic_shezhi"
+            app:layout_constraintTop_toTopOf="@id/mine_avatar"
+            app:layout_constraintBottom_toBottomOf="@id/mine_avatar" />
+
+        <ImageView
+            android:id="@+id/ic_shezhi"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/shezhi"
+            android:layout_marginEnd="5dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/mine_avatar"
+            app:layout_constraintBottom_toBottomOf="@id/mine_avatar" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

@@ -131,7 +131,7 @@
             android:id="@+id/mine_icon"
             android:layout_width="25dp"
             android:layout_height="25dp"
-
+            android:onClick="@{()->activity.toMineFragment()}"
             android:src="@drawable/mine"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"

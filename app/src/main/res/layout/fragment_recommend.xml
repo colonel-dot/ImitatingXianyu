@@ -49,7 +49,7 @@
                 android:id="@+id/dapaiqingcang"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_margin="5dp"
+                android:layout_margin="8dp"
                 app:cardCornerRadius="20sp"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toEndOf="@id/guideline"
@@ -176,10 +176,9 @@
                         android:id="@+id/yuliyuli_text1"/>
 
                     <ImageView
-
                         android:layout_width="70dp"
                         android:layout_height="73dp"
-                        android:layout_marginStart="14dp"
+                        android:layout_marginStart="21dp"
                         android:id="@+id/ic_xiaomabaoli"
                         app:layout_constraintStart_toEndOf="@id/ic_sunwukong"
                         app:layout_constraintTop_toTopOf="@id/ic_sunwukong"/>
@@ -214,7 +213,7 @@
                 android:layout_height="wrap_content"
                 android:nestedScrollingEnabled="false"
                 app:layout_constraintTop_toBottomOf="@id/dapaiqingcang"
-                android:layout_margin="5dp"/>
+                android:layout_margin="10dp"/>
 
         </androidx.constraintlayout.widget.ConstraintLayout>
     </androidx.core.widget.NestedScrollView>

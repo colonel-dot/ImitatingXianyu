@@ -1,11 +1,13 @@
 package com.example.mybusyfish
 
 import android.content.Context
+import android.content.Intent
 import android.graphics.Color
 import android.net.Uri
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import androidx.core.content.ContextCompat.startActivity
 import androidx.core.view.marginStart
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
@@ -36,6 +38,7 @@ class GoodsRecyclerViewAdapter(private val goodsList: List<Goods>)
         val goods = goodsList[position]
         val assetPath = "file:///android_asset/${goods.imageName}"
         val avatarPath = "file:///android_asset/${goods.avatarName}"
+
         holder.binding.userName.text = goods.userName
         holder.binding.price.text = "￥${goods.price}"
         holder.binding.goodsName.text = goods.name
@@ -61,6 +64,11 @@ class GoodsRecyclerViewAdapter(private val goodsList: List<Goods>)
             holder.binding.additionInfo.visibility = View.GONE
         } else {
             holder.binding.additionInfoText.text = goods.addition
+        }
+
+        holder.binding.root.setOnClickListener {
+            val intent = Intent(context, GoodsActivity::class.java)
+            context.startActivity(intent)
         }
 
         Glide.with(context)

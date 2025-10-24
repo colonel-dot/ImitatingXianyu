@@ -10,7 +10,7 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:background="@color/white"
-        android:layout_margin="10dp">
+        android:layout_margin="5dp">
 
         <TextView
             android:layout_width="wrap_content"
@@ -81,7 +81,6 @@
                     android:layout_height="wrap_content"
                     android:id="@+id/fujinyouhui"
                     android:backgroundTint="#F0F8FF"
-                    android:padding="8dp"
                     app:layout_constraintTop_toBottomOf="@id/indicator"
                     android:layout_marginTop="5dp">
                     <androidx.constraintlayout.widget.ConstraintLayout
@@ -531,6 +530,7 @@
                     android:layout_width="match_parent"
                     android:layout_marginStart="5dp"
                     android:layout_marginEnd="5dp"
+                    android:padding="3dp"
                     android:layout_height="100dp"
                     android:id="@+id/ic_dijiamenpiao"
                     app:layout_constraintTop_toBottomOf="@id/fujinyouhui"/>
@@ -564,25 +564,25 @@
 
 
                         <TextView
-                            android:layout_marginStart="7dp"
+                            android:layout_marginStart="9dp"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="代步工具"/>
 
                         <TextView
-                            android:layout_marginStart="5dp"
+                            android:layout_marginStart="8dp"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="上门服务"/>
 
                         <TextView
-                            android:layout_marginStart="5dp"
+                            android:layout_marginStart="8dp"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="萌宠"/>
 
                         <TextView
-                            android:layout_marginStart="5dp"
+                            android:layout_marginStart="8dp"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="家具"/>
@@ -597,10 +597,9 @@
                     android:layout_marginTop="8dp"
                     app:layout_constraintTop_toBottomOf="@id/xuanxiang_bar"
                     android:layout_width="match_parent"
-                    android:layout_height="0dp"
-                    android:padding="15dp"
-                    android:layout_margin="3dp"
-                    android:layout_marginBottom="8dp"/>
+                    android:layout_height="match_parent"
+                    android:paddingBottom="20dp"
+                    app:layout_constraintBottom_toBottomOf="parent" />
 
 
             </androidx.constraintlayout.widget.ConstraintLayout>

@@ -30,6 +30,7 @@
     <color name="green">#00FF00</color>
     <color name="transparent_green">#00FF0080</color>
     <color name="grassgreen">#7CFC00</color>
+    <color name="darkgreen">#006400</color>
     <color name="lightgreen">#39FF14</color>
     <color name="send_color">#07C160</color>
 </resources>

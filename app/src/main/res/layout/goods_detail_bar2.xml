@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:padding="5dp"
+        android:layout_height="match_parent">
+        <View
+            android:layout_width="0dp"
+            android:layout_height="15dp"
+            app:layout_constraintBottom_toBottomOf="@id/guangleyouguang"
+            app:layout_constraintStart_toStartOf="@id/guangleyouguang"
+            app:layout_constraintEnd_toEndOf="@id/guangleyouguang"
+            android:background="@color/apply_yellow"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:textColor="@color/black"
+            android:text="逛了又逛"
+            android:id="@+id/guangleyouguang"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/fujinziti"
+            android:text="附近自提"
+            android:textColor="@color/black"
+            android:layout_marginStart="20dp"
+            app:layout_constraintStart_toEndOf="@id/guangleyouguang"
+            app:layout_constraintTop_toTopOf="@id/guangleyouguang"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tushujiaocai"
+            android:text="图书教材"
+            android:textColor="@color/black"
+
+            android:layout_marginStart="20dp"
+            app:layout_constraintStart_toEndOf="@id/fujinziti"
+            app:layout_constraintTop_toTopOf="@id/fujinziti"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/xuexiziliao"
+            android:textColor="@color/black"
+
+            android:text="学习资料"
+            android:layout_marginStart="20dp"
+            app:layout_constraintStart_toEndOf="@id/tushujiaocai"
+            app:layout_constraintTop_toTopOf="@id/tushujiaocai"/>
+
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

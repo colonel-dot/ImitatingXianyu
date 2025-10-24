@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+        <include layout="@layout/goods_bottom_sheets"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:id="@+id/bottom_sheet"
+            android:layout_marginEnd="5dp"
+            android:layout_height="40dp"
+            android:layout_width="match_parent"/>
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_height="0dp"
+            android:padding="2dp"
+            app:layout_constraintBottom_toTopOf="@id/bottom_sheet">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <include
+                    layout="@layout/goods_details_bar"
+                    android:id="@+id/goods_details_bar"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <include
+                    layout="@layout/goods_intro"
+                    android:id="@+id/goods_info"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    app:layout_constraintTop_toBottomOf="@id/goods_details_bar"/>
+
+                <include layout="@layout/goods_detail_er"
+                    android:id="@+id/goods_detail_er"
+                    app:layout_constraintTop_toBottomOf="@id/goods_info"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="15dp"/>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="8dp"
+                    android:background="@color/system_gray"
+                    android:id="@+id/margin_zone2"
+                    android:layout_marginTop="10dp"
+                    app:layout_constraintTop_toBottomOf="@id/goods_detail_er"/>
+
+                <include layout="@layout/goods_detail_bar2"
+                    android:id="@+id/goods_details_bar2"
+                    app:layout_constraintTop_toBottomOf="@id/margin_zone2"
+                    android:layout_marginTop="10dp"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"/>
+
+
+                <androidx.recyclerview.widget.RecyclerView
+                    app:layout_constraintTop_toBottomOf="@id/goods_details_bar2"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/recyclerView"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.core.widget.NestedScrollView>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

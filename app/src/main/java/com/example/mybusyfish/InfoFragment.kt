@@ -34,15 +34,27 @@ class InfoFragment  : Fragment() {
         super.onViewCreated(view, savedInstanceState)
         val baseUrl = "file:///android_asset/"
         val maixianzhiUrl = Uri.parse("${baseUrl}mutongshouzuo.jpg")
+        val closerUrl = Uri.parse("${baseUrl}closer.jpg")
         Glide.with(this)
             .load(maixianzhiUrl)
             .diskCacheStrategy(DiskCacheStrategy.ALL)  // 缓存优化
             .override(binding.infoList1Layout.xingqu1Avatar.width, binding.infoList1Layout.xingqu1Avatar.height)                      // 按需缩放，防止OOM
             .centerCrop()
             .into(binding.infoList1Layout.xingqu1Avatar)
+
+        Glide.with(this)
+            .load(closerUrl)
+            .diskCacheStrategy(DiskCacheStrategy.ALL)  // 缓存优化
+            .override(binding.infoList1Layout.xingqu1Avatar.width, binding.infoList1Layout.xingqu1Avatar.height)                      // 按需缩放，防止OOM
+            .centerCrop()
+            .into(binding.infoList1Layout.xingqu2Avatar)
         binding.infoList1Layout.guanzhuLayout.setOnClickListener {
             binding.infoList1Layout.guanzhuText.setTextColor(Color.parseColor("#808080"))
             binding.infoList1Layout.guanzhuText.text = "已关注"
+        }
+        binding.infoList1Layout.guanzhuLayout2.setOnClickListener {
+            binding.infoList1Layout.guanzhuText2.setTextColor(Color.parseColor("#808080"))
+            binding.infoList1Layout.guanzhuText2.text = "已关注"
         }
     }
 }
