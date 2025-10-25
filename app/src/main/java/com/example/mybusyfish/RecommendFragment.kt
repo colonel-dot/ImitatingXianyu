@@ -4,23 +4,30 @@ import android.app.Activity
 import android.net.Uri
 import android.os.Bundle
 import android.view.LayoutInflater
+import android.view.MotionEvent
 import android.view.View
+import android.view.ViewConfiguration
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
+import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import androidx.recyclerview.widget.StaggeredGridLayoutManager
+import androidx.viewpager2.widget.ViewPager2
 import com.bumptech.glide.Glide
 import com.bumptech.glide.load.engine.DiskCacheStrategy
 import com.example.mybusyfish.databinding.FragmentRecommendBinding
 import com.example.mybusyfish.model.Goods
 import com.google.android.material.badge.BadgeDrawable
 import com.google.android.material.badge.BadgeUtils
+import kotlin.math.abs
 
 
 class RecommendFragment: Fragment() {
     private lateinit var binding: FragmentRecommendBinding
     private val goodsList: MutableList<Goods> = mutableListOf()
-
+    private var initialX = 0f
+    private var initialY = 0f
+    private val recommendList: MutableList<RecommendItem> = mutableListOf()
     override fun onResume() {
         super.onResume()
     }
@@ -36,116 +43,147 @@ class RecommendFragment: Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        binding.recommendViewpager2.getChildAt(0).setOnTouchListener { v, event ->
-            v.parent.requestDisallowInterceptTouchEvent(true)
-            false
-        }
-        val fragmentList: List<Fragment> = listOf(Banner1Fragment(), Banner2Fragment())
-        val adapter: RecommendViewPagerAdapter = RecommendViewPagerAdapter(this, fragmentList)
-        binding.recommendViewpager2.adapter = adapter
-        binding.indicator.setViewPager(binding.recommendViewpager2)
-        initBaseView()
+        val recyclerView = binding.recommendParentRv
         initGoodsList()
-        val recyclerViewAdapter = GoodsRecyclerViewAdapter(goodsList)
-        binding.recommendRecyclerview.adapter = recyclerViewAdapter
-        binding.recommendRecyclerview.layoutManager = StaggeredGridLayoutManager(2,
-            StaggeredGridLayoutManager.VERTICAL)
+        val touchSlop = ViewConfiguration.get(requireContext()).scaledTouchSlop
+        val viewPager = (requireParentFragment().view
+            ?.findViewById<ViewPager2>(R.id.home_viewpager2))
+        recyclerView.apply {
+            adapter = HomeRecommendParentAdapter(recommendList, this@RecommendFragment)
+            layoutManager = StaggeredGridLayoutManager(2, StaggeredGridLayoutManager.VERTICAL)
+            isNestedScrollingEnabled = false
+
+
+
+
+            setOnTouchListener { _, ev ->
+                val parentVp = requireParentFragment().requireView()
+                    .findViewById<ViewPager2>(R.id.home_viewpager2)
+
+                when (ev.action) {
+                    MotionEvent.ACTION_DOWN -> {
+                        initialX = ev.x
+                        initialY = ev.y
+                        parentVp.requestDisallowInterceptTouchEvent(true)
+                    }
+
+                    MotionEvent.ACTION_MOVE -> {
+                        val dx = ev.x - initialX
+                        val dy = ev.y - initialY
+
+                        val absDx = kotlin.math.abs(dx)
+                        val absDy = kotlin.math.abs(dy)
+
+                        // 计算滑动角度
+                        val angle = Math.toDegrees(kotlin.math.atan2(absDy, absDx).toDouble())
+
+                        if (absDx > touchSlop || absDy > touchSlop) {
+                            if (angle < 45) {
+                                // 水平滑动 → 允许翻页
+                                parentVp.requestDisallowInterceptTouchEvent(false)
+                            } else {
+                                // 垂直滑动 → RecyclerView 拿事件
+                                parentVp.requestDisallowInterceptTouchEvent(true)
+                            }
+                        }
+                    }
+                }
+                false
+            }
+
+        }
     }
 
-    fun initBaseView(){
-        val baseUrl = "file:///android_asset/"
-        val eyushanUrl = Uri.parse("${baseUrl}eyushan.jpg")
-        val sunwukongUrl = Uri.parse("${baseUrl}sunwukong.jpg")
-        val xiaomabaoliUrl = Uri.parse("${baseUrl}xiaomabaoli.jpg")
-        val goodsBianmuUrl = Uri.parse("${baseUrl}bianmu.jpg")
-        Glide.with(this)
-            .load(eyushanUrl)
-            .diskCacheStrategy(DiskCacheStrategy.ALL)  // 缓存优化
-            .override(binding.eyushan.width, binding.eyushan.height)                      // 按需缩放，防止OOM
-            .centerCrop()
-            .into(binding.eyushan)
-        Glide.with(this)
-            .load(sunwukongUrl)
-            .diskCacheStrategy(DiskCacheStrategy.ALL)  // 缓存优化
-            .override(binding.icSunwukong.width, binding.icSunwukong.height)                      // 按需缩放，防止OOM
-            .centerCrop()
-            .into(binding.icSunwukong)
-
-        Glide.with(this)
-            .load(xiaomabaoliUrl)
-            .diskCacheStrategy(DiskCacheStrategy.ALL)  // 缓存优化
-            .override(binding.icXiaomabaoli.width, binding.icXiaomabaoli.height)                      // 按需缩放，防止OOM
-            .centerCrop()
-            .into(binding.icXiaomabaoli)
-
-        val badge = BadgeDrawable.create(requireContext())
-
-        badge.isVisible = true
-    }
 
     fun initGoodsList() {
-        repeat(2){
-            goodsList.add(
-                Goods(
-                    "二十四史一套全的，有点笔记痕迹，光明日报出版社",
-                    180f,
-                    7,
-                    "ershisishi.jpg",
-                    "高雪芹",
-                    "makongduo.jpg",
-                    false,
-                    "古籍控的终极梦想",
-                    true
+        recommendList.apply {
+            add(RecommendItem.RecommendBar)
+            repeat(2) {
+                add(
+                    RecommendItem.GoodsItem(
+                        Goods(
+                            "二十四史一套全的，有点笔记痕迹，光明日报出版社",
+                            180f,
+                            7,
+                            "ershisishi.jpg",
+                            "高雪芹",
+                            "makongduo.jpg",
+                            false,
+                            "古籍控的终极梦想",
+                            true
+                        )
+                    )
                 )
-            )
-            goodsList.add(
-                Goods(
-                    "【清仓处理】全新未使用",
-                    22.66f,
-                    228,
-                    "nailong.jpg",
-                    "刘组长",
-                    "liuyaoheng.jpg",
-                    true,
-                    baoyou = false
+                add(
+                    RecommendItem.GoodsItem(
+                        Goods(
+                            "【清仓处理】全新未使用",
+                            22.66f,
+                            228,
+                            "nailong.jpg",
+                            "刘组长",
+                            "liuyaoheng.jpg",
+                            true,
+                            baoyou = false
+                        )
+                    )
                 )
-            )
-            goodsList.add(
-                Goods(
-                    "康比特锌镁肌酸100g",
-                    22.30f,
-                    1277,
-                    "jisuan.jpg",
-                    "于瓦辛格",
-                    "yuhao.jpg",
-                    false,
-                    "健身大佬的秘密藏货",
-                    baoyou = true
+                add(
+                    RecommendItem.GoodsItem(
+                        Goods(
+                            "康比特锌镁肌酸100g",
+                            22.30f,
+                            1277,
+                            "jisuan.jpg",
+                            "于瓦辛格",
+                            "yuhao.jpg",
+                            false,
+                            "健身大佬的秘密藏货",
+                            baoyou = true
+                        )
+                    )
                 )
-            )
-            goodsList.add(Goods("oppopadair2代,", 640f, 9, "pad.jpg", "蒿擎天", "haorunyuan.jpg"))
-            goodsList.add(
-                Goods(
-                    "小米手环8，标准版,功能完整",
-                    82f,
-                    11,
-                    "shouhuan.jpg",
-                    "雪魔头",
-                    "lijiaxue.jpg",
-                    true
+                add(
+                    RecommendItem.GoodsItem(
+                        Goods(
+                            "oppopadair2代",
+                            640f,
+                            9,
+                            "pad.jpg",
+                            "蒿擎天",
+                            "haorunyuan.jpg"
+                        )
+                    )
                 )
-            )
-            goodsList.add(
-                Goods(
-                    "必备青春疼痛文学",
-                    20f,
-                    39,
-                    "xiaoshuo.jpg",
-                    "徐某空",
-                    "xuzhaoru.jpg",
-                    true
+                add(
+                    RecommendItem.GoodsItem(
+                        Goods(
+                            "小米手环8，标准版,功能完整",
+                            82f,
+                            11,
+                            "shouhuan.jpg",
+                            "雪魔头",
+                            "lijiaxue.jpg",
+                            true
+                        )
+                    )
                 )
-            )
+                add(
+                    RecommendItem.GoodsItem(
+                        Goods(
+                            "必备青春疼痛文学",
+                            20f,
+                            39,
+                            "xiaoshuo.jpg",
+                            "徐某空",
+                            "xuzhaoru.jpg",
+                            true
+                        )
+                    )
+                )
+            }
         }
+
+
     }
 }

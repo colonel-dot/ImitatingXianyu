@@ -27,6 +27,7 @@ class GoodsActivity : AppCompatActivity() {
         binding.recyclerView.adapter = recyclerViewAdapter
         binding.recyclerView.layoutManager = StaggeredGridLayoutManager(2,
             StaggeredGridLayoutManager.VERTICAL)
+        binding.goodsDetailsBar.leftArrow.setOnClickListener { finish() }
     }
 
     fun initBaseView() {

@@ -29,6 +29,10 @@ class GoodsRecyclerViewAdapter(private val goodsList: List<Goods>)
         return ViewHolder(binding)
     }
 
+    override fun getItemViewType(position: Int): Int {
+        return super.getItemViewType(position)
+    }
+
 
     override fun onBindViewHolder(
         holder: GoodsRecyclerViewAdapter.ViewHolder,
@@ -88,6 +92,7 @@ class GoodsRecyclerViewAdapter(private val goodsList: List<Goods>)
             .override(dpToPx(context, 13f), dpToPx(context, 13f))
             .circleCrop()
             .error(com.example.mybusyfish.R.drawable.jiazaishibai)
+            .thumbnail(0.25f) // 先加载低清图
             .placeholder(com.example.mybusyfish.R.drawable.morentouxiang)
             .into(holder.binding.avatar)
 

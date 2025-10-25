@@ -8,7 +8,7 @@
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="wrap_content">
 
         <com.google.android.material.card.MaterialCardView
             app:layout_constraintTop_toTopOf="parent"
@@ -82,7 +82,7 @@
                     android:id="@+id/shoucang"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginStart="33dp"
+                    android:layout_marginStart="25dp"
 
                     android:text="我的收藏"
                     android:textColor="@color/black"
@@ -105,7 +105,7 @@
                     android:id="@+id/lishiliulan"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginStart="33dp"
+                    android:layout_marginStart="28dp"
 
                     android:text="历史浏览"
                     android:textColor="@color/black"
@@ -127,7 +127,7 @@
                     android:id="@+id/wodeguanzhu"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginStart="33dp"
+                    android:layout_marginStart="28dp"
                     android:text="我的关注"
                     android:textColor="@color/black"
                     app:layout_constraintStart_toEndOf="@id/lishiliulan"
@@ -148,7 +148,7 @@
                     android:id="@+id/hongbaokaquan"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginStart="33dp"
+                    android:layout_marginStart="28dp"
                     android:text="红包卡券"
                     android:textColor="@color/black"
                     app:layout_constraintStart_toEndOf="@id/wodeguanzhu"
@@ -157,6 +157,25 @@
 
             </androidx.constraintlayout.widget.ConstraintLayout>
 
+        </com.google.android.material.card.MaterialCardView>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:id="@+id/margin1"
+            app:layout_constraintTop_toBottomOf="@id/mine_info_layout"
+            android:background="@color/system_gray"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/mine_viewpager2_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/margin1">
+            <androidx.viewpager2.widget.ViewPager2
+                android:background="@color/white"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/mine_viewpager2"/>
         </com.google.android.material.card.MaterialCardView>
 
     </androidx.constraintlayout.widget.ConstraintLayout>
