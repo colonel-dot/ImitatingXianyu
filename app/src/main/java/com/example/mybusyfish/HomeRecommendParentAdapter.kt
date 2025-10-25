@@ -11,13 +11,6 @@ import androidx.recyclerview.widget.RecyclerView
 import androidx.recyclerview.widget.StaggeredGridLayoutManager
 import com.bumptech.glide.Glide
 import com.bumptech.glide.load.engine.DiskCacheStrategy
-import com.example.mybusyfish.MineParentAdapter.DealVH
-import com.example.mybusyfish.MineParentAdapter.GoodsVH
-import com.example.mybusyfish.MineParentAdapter.HeaderVH
-import com.example.mybusyfish.MineParentAdapter.InfoVH
-import com.example.mybusyfish.databinding.MineBarBinding
-import com.example.mybusyfish.databinding.MineDealBinding
-import com.example.mybusyfish.databinding.MineInfoBinding
 import com.example.mybusyfish.databinding.RecommendBarBinding
 import com.example.mybusyfish.databinding.RecommendItemLayoutBinding
 import com.example.mybusyfish.model.Goods
