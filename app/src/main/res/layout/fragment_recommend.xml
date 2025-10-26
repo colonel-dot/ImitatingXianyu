@@ -6,7 +6,7 @@
 
     </data>
     <androidx.recyclerview.widget.RecyclerView
-        android:layout_marginStart="8dp"
+        android:padding="5dp"
         android:background="@color/system_gray"
         android:layout_width="match_parent"
         android:layout_height="match_parent"

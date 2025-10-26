@@ -15,6 +15,7 @@
             android:layout_width="match_parent"
             android:backgroundTint="@color/white"
             android:id="@+id/mine_deal_layout"
+            app:strokeColor="@color/white"
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             android:layout_height="wrap_content">
@@ -29,6 +30,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="我的交易"
+                    android:textStyle="bold"
                     android:textSize="15sp"
                     android:textColor="@color/black"
                     app:layout_constraintTop_toTopOf="parent"
@@ -124,7 +126,6 @@
             android:layout_height="wrap_content"
             android:backgroundTint="@color/apply_yellow"
             android:layout_marginEnd="4dp"
-            android:layout_marginTop="2dp"
             app:layout_constraintEnd_toEndOf="@id/mine_deal_layout"
             app:layout_constraintTop_toTopOf="@id/mine_deal_layout">
 

@@ -1,5 +1,6 @@
 package com.example.mybusyfish
 
+import android.content.Context
 import android.content.Intent
 import android.graphics.Color
 import android.net.Uri
@@ -113,7 +114,6 @@ class HomeRecommendParentAdapter(private val items: List<RecommendItem>, val fra
 
     private fun bindGoods(binding: RecommendItemLayoutBinding, goods: Goods) {
         val context = binding.root.context
-
         binding.userName.text = goods.userName
         binding.price.text = "￥${goods.price}"
         binding.goodsName.text = goods.name
@@ -142,6 +142,8 @@ class HomeRecommendParentAdapter(private val items: List<RecommendItem>, val fra
             .load(Uri.parse("file:///android_asset/${goods.imageName}"))
             .placeholder(R.drawable.jiazaizhong)
             .error(R.drawable.jiazaishibai)
+            .override(dpToPx(context, 170f),
+                dpToPx(context, 185f))
             .centerCrop()
             .thumbnail(0.25f) // 先加载低清图
             .diskCacheStrategy(DiskCacheStrategy.ALL)
@@ -150,9 +152,14 @@ class HomeRecommendParentAdapter(private val items: List<RecommendItem>, val fra
         Glide.with(context)
             .load(Uri.parse("file:///android_asset/${goods.avatarName}"))
             .circleCrop()
+            .override(dpToPx(context, 13f), dpToPx(context, 13f))
             .thumbnail(0.25f) // 先加载低清图
             .error(R.drawable.morentouxiang)
             .into(binding.avatar)
+    }
+
+    fun dpToPx(context: Context, dp: Float): Int {
+        return (dp * context.resources.displayMetrics.density).toInt()
     }
 
     class BarVH(val binding: RecommendBarBinding) : RecyclerView.ViewHolder(binding.root)
