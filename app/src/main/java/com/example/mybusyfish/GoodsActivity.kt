@@ -35,7 +35,7 @@ class GoodsActivity : AppCompatActivity() {
             .load(Uri.parse("file:///android_asset/ershisishi.jpg"))
             .placeholder(com.example.mybusyfish.R.drawable.jiazaizhong)
             .error(com.example.mybusyfish.R.drawable.jiazaishibai)
-            .override(170, 185) // 按实际 ImageView 尺寸压缩
+            .override(binding.goodsInfo.icGoods.width, 310) // 按实际 ImageView 尺寸压缩
             .centerCrop()
             .diskCacheStrategy(DiskCacheStrategy.ALL)
             .thumbnail(0.25f) // 先加载低清图
