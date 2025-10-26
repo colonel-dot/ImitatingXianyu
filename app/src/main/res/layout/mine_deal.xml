@@ -7,6 +7,7 @@
     </data>
 
     <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_marginTop="5dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
 
@@ -40,14 +41,16 @@
                     android:src="@drawable/wofabude"
                     app:layout_constraintTop_toBottomOf="@id/deal_text"
                     app:layout_constraintStart_toStartOf="@id/deal_text"
-                    android:layout_marginStart="50dp"
+                    android:layout_marginStart="35dp"
                     android:layout_marginTop="15dp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:textSize="12sp"
+                    android:textSize="10sp"
                     android:text="我发布的"
+                    android:textColor="@color/black"
+
                     app:layout_constraintTop_toBottomOf="@id/ic_fabu"
                     app:layout_constraintStart_toStartOf="@id/ic_fabu"
                     app:layout_constraintEnd_toEndOf="@id/ic_fabu" />
@@ -60,13 +63,15 @@
                     app:layout_constraintTop_toTopOf="@id/ic_fabu"
                     app:layout_constraintBottom_toBottomOf="@id/ic_fabu"
                     app:layout_constraintStart_toEndOf="@id/ic_fabu"
-                    android:layout_marginStart="50dp" />
+                    android:layout_marginStart="45dp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="我卖出的"
-                    android:textSize="12sp"
+                    android:textSize="10sp"
+                    android:textColor="@color/black"
+
                     app:layout_constraintTop_toBottomOf="@id/ic_womaichude"
                     app:layout_constraintStart_toStartOf="@id/ic_womaichude"
                     app:layout_constraintEnd_toEndOf="@id/ic_womaichude" />
@@ -79,13 +84,15 @@
                     app:layout_constraintTop_toTopOf="@id/ic_womaichude"
                     app:layout_constraintBottom_toBottomOf="@id/ic_womaichude"
                     app:layout_constraintStart_toEndOf="@id/ic_womaichude"
-                    android:layout_marginStart="50dp" />
+                    android:layout_marginStart="45dp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="我买到的"
-                    android:textSize="13sp"
+                    android:textSize="10sp"
+                    android:textColor="@color/black"
+
                     app:layout_constraintTop_toBottomOf="@id/ic_womaidaode"
                     app:layout_constraintStart_toStartOf="@id/ic_womaidaode"
                     app:layout_constraintEnd_toEndOf="@id/ic_womaidaode" />
@@ -98,13 +105,14 @@
                     app:layout_constraintTop_toTopOf="@id/ic_womaidaode"
                     app:layout_constraintBottom_toBottomOf="@id/ic_womaidaode"
                     app:layout_constraintStart_toEndOf="@id/ic_womaidaode"
-                    android:layout_marginStart="50dp" />
+                    android:layout_marginStart="45dp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="待评价"
-                    android:textSize="12sp"
+                    android:textSize="10sp"
+                    android:textColor="@color/black"
                     app:layout_constraintTop_toBottomOf="@id/ic_daipingjia"
                     app:layout_constraintStart_toStartOf="@id/ic_daipingjia"
                     app:layout_constraintEnd_toEndOf="@id/ic_daipingjia" />
@@ -115,7 +123,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/apply_yellow"
-            android:layout_marginEnd="2dp"
+            android:layout_marginEnd="4dp"
             android:layout_marginTop="2dp"
             app:layout_constraintEnd_toEndOf="@id/mine_deal_layout"
             app:layout_constraintTop_toTopOf="@id/mine_deal_layout">
@@ -129,7 +137,7 @@
 
         <View
             android:layout_width="match_parent"
-            android:layout_height="5dp"
+            android:layout_height="8dp"
             android:background="@color/system_gray"
             android:id="@+id/margin_zone2"
             app:layout_constraintTop_toBottomOf="@id/mine_deal_layout"/>
@@ -139,6 +147,7 @@
             android:layout_height="wrap_content"
             android:id="@+id/mine_activity"
             app:layout_constraintTop_toBottomOf="@id/margin_zone2"/>
+
 
 
     </androidx.constraintlayout.widget.ConstraintLayout>

@@ -69,7 +69,8 @@ class MineParentAdapter(
         when (val item = items[position]) {
             is MineItem.GoodsItem -> bindGoods((holder as GoodsVH).binding, item.goods)
             is MineItem.Info -> startLunbo(holder as InfoVH) // 仅绑定Info类型时启动轮播
-            else -> Unit
+            is MineItem.Deal -> initBaseView(holder as DealVH)
+            else -> null
         }
     }
 
@@ -94,6 +95,16 @@ class MineParentAdapter(
     class HeaderVH(val binding: MineBarBinding) : RecyclerView.ViewHolder(binding.root)
     class DealVH(val binding: MineDealBinding) : RecyclerView.ViewHolder(binding.root)
     class GoodsVH(val binding: RecommendItemLayoutBinding) : RecyclerView.ViewHolder(binding.root)
+
+
+    private fun initBaseView(holder: DealVH) {
+        Glide.with(holder.binding.root.context)
+            .load("file:///android_asset/mine.jpg")
+            .override(holder.binding.mineActivity.width, holder.binding.mineActivity.height)
+            .thumbnail(0.25f)
+            .diskCacheStrategy(DiskCacheStrategy.ALL)
+            .into(holder.binding.mineActivity)
+    }
 
     // ------- 轮播图核心逻辑（修复重复调用问题） -------
     private fun startLunbo(holder: InfoVH) {
@@ -171,11 +182,14 @@ class MineParentAdapter(
             context.startActivity(Intent(context, GoodsActivity::class.java))
         }
 
+
+
         Glide.with(context)
             .load(Uri.parse("file:///android_asset/${goods.imageName}"))
             .placeholder(R.drawable.jiazaizhong)
             .error(R.drawable.jiazaishibai)
             .centerCrop()
+            .override(170, 185)
             .thumbnail(0.25f) // 先加载低清图
             .diskCacheStrategy(DiskCacheStrategy.ALL)
             .into(binding.icGoods)
@@ -183,6 +197,7 @@ class MineParentAdapter(
         Glide.with(context)
             .load(Uri.parse("file:///android_asset/${goods.avatarName}"))
             .circleCrop()
+            .override(13, 13)
             .error(R.drawable.morentouxiang)
             .thumbnail(0.25f) // 先加载低清图
             .into(binding.avatar)
