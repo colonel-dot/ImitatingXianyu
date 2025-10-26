@@ -11,6 +11,8 @@ import androidx.recyclerview.widget.RecyclerView
 import androidx.recyclerview.widget.StaggeredGridLayoutManager
 import com.bumptech.glide.Glide
 import com.bumptech.glide.load.engine.DiskCacheStrategy
+import com.bumptech.glide.load.resource.bitmap.RoundedCorners
+import com.bumptech.glide.request.RequestOptions
 import com.example.mybusyfish.databinding.RecommendBarBinding
 import com.example.mybusyfish.databinding.RecommendItemLayoutBinding
 import com.example.mybusyfish.model.Goods
@@ -80,6 +82,7 @@ class HomeRecommendParentAdapter(private val items: List<RecommendItem>, val fra
             .thumbnail(0.25f) // 先加载低清图
             .override(binding.eyushan.width, binding.eyushan.height)                      // 按需缩放，防止OOM
             .centerCrop()
+            .apply(RequestOptions.bitmapTransform(RoundedCorners(15)))
             .into(binding.eyushan)
         Glide.with(context)
             .load(sunwukongUrl)
@@ -87,6 +90,7 @@ class HomeRecommendParentAdapter(private val items: List<RecommendItem>, val fra
             .thumbnail(0.25f) // 先加载低清图
             .override(binding.icSunwukong.width, binding.icSunwukong.height)                      // 按需缩放，防止OOM
             .centerCrop()
+            .apply(RequestOptions.bitmapTransform(RoundedCorners(15)))
             .into(binding.icSunwukong)
 
         Glide.with(context)
@@ -95,6 +99,7 @@ class HomeRecommendParentAdapter(private val items: List<RecommendItem>, val fra
             .thumbnail(0.25f) // 先加载低清图
             .override(binding.icXiaomabaoli.width, binding.icXiaomabaoli.height)                      // 按需缩放，防止OOM
             .centerCrop()
+            .apply(RequestOptions.bitmapTransform(RoundedCorners(15)))
             .into(binding.icXiaomabaoli)
         val fragmentList: List<Fragment> = listOf(Banner1Fragment(), Banner2Fragment())
         val adapter: RecommendViewPagerAdapter = RecommendViewPagerAdapter(fragment, fragmentList)

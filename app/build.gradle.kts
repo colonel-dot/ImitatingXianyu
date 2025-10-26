@@ -10,6 +10,7 @@ android {
 
     buildFeatures {
         dataBinding = true
+        viewBinding = true
     }
 
     defaultConfig {
@@ -54,6 +55,8 @@ android {
 dependencies {
     implementation ("jp.wasabeef:recyclerview-animators:4.0.2")
     implementation ("com.github.bumptech.glide:glide:4.15.1")
+    implementation(libs.androidx.navigation.fragment.ktx)
+    implementation(libs.androidx.navigation.ui.ktx)
     kapt ("com.github.bumptech.glide:compiler:4.15.1")
     implementation ("me.relex:circleindicator:2.1.6")
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.0")

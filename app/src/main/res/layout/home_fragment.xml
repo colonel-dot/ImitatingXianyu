@@ -8,6 +8,7 @@
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
+        android:background="@color/system_gray"
         android:layout_height="match_parent">
 
         <ImageView
@@ -51,6 +52,7 @@
             android:layout_marginTop="5dp"
             app:tabMode="scrollable"
             android:gravity="start"
+            android:background="@color/white"
             app:tabTextColor="@color/gray"
             app:tabSelectedTextColor="@color/black"
             app:tabGravity="start"
@@ -63,6 +65,7 @@
             android:id="@+id/home_viewpager2"
             android:layout_width="match_parent"
             android:layout_height="0dp"
+            android:background="@color/white"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintTop_toBottomOf="@id/home_tab" />
 

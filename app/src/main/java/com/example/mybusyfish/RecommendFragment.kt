@@ -53,9 +53,6 @@ class RecommendFragment: Fragment() {
             layoutManager = StaggeredGridLayoutManager(2, StaggeredGridLayoutManager.VERTICAL)
             isNestedScrollingEnabled = false
 
-
-
-
             setOnTouchListener { _, ev ->
                 val parentVp = requireParentFragment().requireView()
                     .findViewById<ViewPager2>(R.id.home_viewpager2)
