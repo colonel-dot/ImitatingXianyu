@@ -15,7 +15,7 @@
             android:id="@+id/liaoyiliao_layout"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:backgroundTint="@color/apply_yellow"
+            android:backgroundTint="@color/yellow"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent">
 
@@ -51,7 +51,9 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginEnd="15dp"
-            android:backgroundTint="@color/system_gray"
+            android:padding="6dp"
+
+            android:backgroundTint="@color/light_yellow"
             app:layout_constraintBottom_toBottomOf="@id/liaoyiliao_layout"
             app:layout_constraintEnd_toStartOf="@id/liaoyiliao_layout"
             app:layout_constraintTop_toTopOf="@id/liaoyiliao_layout">

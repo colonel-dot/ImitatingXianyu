@@ -9,7 +9,7 @@
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:padding="10dp">
+        android:padding="6dp">
 
         <TextView
             android:id="@+id/price"
@@ -56,7 +56,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="5dp"
-            android:text="二十四史全套16册，光明日报出版社出版，高山主编。书籍品相完好，内页干净整洁，印刷清晰。系统记录中国古代历史，从先秦到明清，共3249卷，约4200万字。适合历史研究和传统文化爱好者阅读。感兴趣的朋友欢迎私聊，不退不换哦～"
+            android:text="  二十四史全套16册，光明日报出版社出版，高山主编。\n  书籍品相完好，内页干净整洁，印刷清晰。系统记录中国古代历史，从先秦到明清，共3249卷，约4200万字。适合历史研究和传统文化爱好者阅读。\n  感兴趣的朋友欢迎私聊，不退不换哦～"
             app:layout_constraintTop_toBottomOf="@id/baoyou_layout" />
 
         <View
@@ -143,6 +143,7 @@
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="30dp"
+            android:id="@+id/liuyankuang"
             android:background="@drawable/bg_search_bar"
             app:layout_constraintTop_toTopOf="@id/avatar"
             app:layout_constraintBottom_toBottomOf="@id/avatar"
@@ -162,6 +163,13 @@
                 android:textColor="@color/gray"
                 android:text="我有话要说" />
         </LinearLayout>
+
+        <View
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="10dp"
+            android:background="@color/system_gray"
+            app:layout_constraintTop_toBottomOf="@id/liuyankuang"/>
 
 
     </androidx.constraintlayout.widget.ConstraintLayout>

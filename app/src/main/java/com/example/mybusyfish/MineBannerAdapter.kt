@@ -10,7 +10,6 @@ import com.example.mybusyfish.model.MyBanner
 import kotlin.contracts.contract
 
 class MineBannerAdapter(private val list: List<MyBanner>) : RecyclerView.Adapter<MineBannerAdapter.ViewHolder>() {
-    //private val list : List<MyBanner> = mutableListOf()
     class ViewHolder(val binding: MineLunboBinding) : RecyclerView.ViewHolder(binding.root) {
 
     }

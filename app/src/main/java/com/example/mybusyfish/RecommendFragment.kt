@@ -46,8 +46,7 @@ class RecommendFragment: Fragment() {
         val recyclerView = binding.recommendParentRv
         initGoodsList()
         val touchSlop = ViewConfiguration.get(requireContext()).scaledTouchSlop
-        val viewPager = (requireParentFragment().view
-            ?.findViewById<ViewPager2>(R.id.home_viewpager2))
+        val viewPager = (requireParentFragment().view?.findViewById<ViewPager2>(R.id.home_viewpager2))
         recyclerView.apply {
             adapter = HomeRecommendParentAdapter(recommendList, this@RecommendFragment)
             layoutManager = StaggeredGridLayoutManager(2, StaggeredGridLayoutManager.VERTICAL)

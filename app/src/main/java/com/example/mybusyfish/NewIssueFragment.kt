@@ -1,6 +1,7 @@
 package com.example.mybusyfish
 
 import android.graphics.Color
+import android.graphics.drawable.ColorDrawable
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -43,18 +44,18 @@ class NewIssueFragment : Fragment() {
         popupWindow = PopupWindow(popupView, LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT,
             true)
+        popupWindow.setBackgroundDrawable(ColorDrawable(Color.WHITE))
         listView = popupView.findViewById<ListView>(R.id.filter_condition)
         popupWindow.isOutsideTouchable = true
         popupWindow.setOnDismissListener {
             dimBackground(1.0f)
         }
-        binding.newissueFilter.gerenxianzhiLayout.setOnClickListener { showMenu(it, moreOptions, "个人闲置")  }
         binding.newissueFilter.gengduoLayout.setOnClickListener { showMenu(it, moreOptions, "更多")  }
         binding.newissueFilter.xinyongyouxiuLayout.setOnClickListener { showMenu(it, creditOptions, "卖家信用")  }
         binding.newissueFilter.fabushijianLayout.setOnClickListener { showMenu(it, timeOptions, "发布时间") }
         initGoodsList()
         recyclerViewAdapter = GoodsRecyclerViewAdapter(goodsList)
-
+        binding.newissueRecyclerView.itemAnimator = ScaleInAnimator()
         binding.newissueRecyclerView.adapter = recyclerViewAdapter
         (binding.newissueRecyclerView.itemAnimator as? androidx.recyclerview.widget.SimpleItemAnimator)?.supportsChangeAnimations = true
         binding.newissueRecyclerView.layoutManager = StaggeredGridLayoutManager(2,
@@ -62,15 +63,14 @@ class NewIssueFragment : Fragment() {
     }
 
     private fun showMenu(anchor: View, options: List<String>, type: String) {
-        dimBackground(0.8f)  // 背景半透明
-
+        dimBackground(0.8f)
         val adapter = ArrayAdapter(requireContext(), android.R.layout.simple_list_item_1, options)
         listView.adapter = adapter
-        binding.newissueRecyclerView.itemAnimator = ScaleInAnimator()
+
         listView.setOnItemClickListener { _, _, position, _ ->
             // 只有在这里点击了某个选项时，才执行逻辑
 
-            // 👉 根据选项执行对应操作（举例）
+            // 根据选项执行对应操作（举例）
             goodsList.add(2,
                 Goods(
                     "科迪亚克岛棕熊gk",
@@ -115,8 +115,6 @@ class NewIssueFragment : Fragment() {
             dimBackground(1f)
         }
     }
-
-
 
     private fun dimBackground(alpha: Float) {
         val lp = requireActivity().window.attributes

@@ -29,7 +29,7 @@
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
                 android:padding="8dp"
-                android:background="@color/apply_yellow"
+                android:background="@color/yellow"
                 android:layout_height="wrap_content">
 
                 <com.example.mybusyfish.CustomFontTextView
@@ -43,11 +43,11 @@
                     android:layout_marginStart="5dp" />
 
                 <TextView
-                    android:textSize="7sp"
+                    android:textSize="11sp"
                     android:id="@+id/liuliangquan"
                     app:layout_constraintStart_toStartOf="@id/dengji_text"
                     app:layout_constraintTop_toBottomOf="@id/dengji_text"
-                    android:layout_marginTop="3dp"
+                    android:layout_marginTop="5dp"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="流量券、红包、寄件券等大礼包等你领取" />

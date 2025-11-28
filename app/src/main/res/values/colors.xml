@@ -27,6 +27,7 @@
     <color name="yellow">#FFFF00</color>
     <color name="light_yellow">#FFFFE0</color>
     <color name="apply_yellow"> #FFFACD</color>
+    <color name="my_yellow"> #F9F9CD</color>
     <color name="green">#00FF00</color>
     <color name="transparent_green">#00FF0080</color>
     <color name="grassgreen">#7CFC00</color>
